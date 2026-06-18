@@ -37,7 +37,8 @@ cask "google-cloud-sdk"
 # ---------- AI & local models -----------------------------------------------
 brew "ollama"           # Local LLM runner (CLI). Start with: ollama serve
 cask "lm-studio"        # Local LLM runner (GUI)
-cask "wispr-flow"       # AI voice-to-text dictation
+tap "human37/open-wispr"
+brew "open-wispr"       # Local, private voice dictation (open-source Wispr Flow alternative)
 
 # ---------- Development apps ------------------------------------------------
 cask "visual-studio-code"
@@ -74,7 +75,6 @@ cask "vlc"
 
 # Design & creative
 cask "gimp"
-cask "inkscape"
 cask "bambu-studio"
 
 # ---------- Mac system utilities --------------------------------------------
