@@ -21,6 +21,8 @@ source $ZSH/oh-my-zsh.sh
 
 # Homebrew
 eval "$(/opt/homebrew/bin/brew shellenv)"
+# Skip interactive [y/n] prompts during `brew upgrade` (e.g. major version bumps)
+export HOMEBREW_NO_INTERACTIVE=1
 
 # Ruby (keg-only, needs explicit PATH)
 export PATH="/opt/homebrew/opt/ruby/bin:$PATH"
