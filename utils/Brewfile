@@ -37,6 +37,7 @@ cask "google-cloud-sdk"
 # ---------- AI & local models -----------------------------------------------
 brew "ollama"           # Local LLM runner (CLI). Start with: ollama serve
 cask "lm-studio"        # Local LLM runner (GUI)
+cask "google-gemini"    # Google Gemini desktop app
 tap "human37/open-wispr"
 brew "open-wispr"       # Local, private voice dictation (open-source Wispr Flow alternative)
 
