@@ -32,7 +32,7 @@ brew "awscli"
 brew "azure-cli"
 brew "s3cmd"
 brew "supabase/tap/supabase"
-cask "google-cloud-sdk"
+cask "gcloud-cli"
 
 # ---------- AI & local models -----------------------------------------------
 brew "ollama"           # Local LLM runner (CLI). Start with: ollama serve
@@ -78,10 +78,13 @@ cask "vlc"
 cask "gimp"
 cask "bambu-studio"
 
+# Gaming
+cask "steam"
+
 # ---------- Mac system utilities --------------------------------------------
 cask "rectangle"
 cask "maccy"
 cask "keepingyouawake"
-cask "flux"
+cask "flux-app"
 cask "bitwarden"
 cask "yubico-authenticator"
