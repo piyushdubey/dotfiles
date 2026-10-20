@@ -60,6 +60,7 @@ cask "notion"
 cask "microsoft-office"
 cask "google-drive"
 cask "calibre"
+cask "adobe-acrobat-reader"
 
 # Communication
 cask "slack"
