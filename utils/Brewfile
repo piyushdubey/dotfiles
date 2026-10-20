@@ -47,6 +47,7 @@ cask "cursor"
 cask "iterm2"
 cask "bruno"            # API client (Postman alternative)
 cask "sourcetree"
+cask "termius"          # SSH client
 # google-chrome is intentionally NOT managed here. Chrome's own updater
 # reinstalls the app root-owned, so `brew bundle` fails trying to upgrade it
 # and aborts the rest of this Brewfile. Chrome keeps itself current on its own.
