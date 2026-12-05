@@ -61,6 +61,7 @@ cask "notion"
 cask "microsoft-office"
 cask "google-drive"
 cask "calibre"
+cask "readest"          # ebook reader
 cask "adobe-acrobat-reader"
 
 # Communication
