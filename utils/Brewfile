@@ -37,6 +37,7 @@ cask "gcloud-cli"
 # ---------- AI & local models -----------------------------------------------
 brew "ollama"           # Local LLM runner (CLI). Start with: ollama serve
 cask "lm-studio"        # Local LLM runner (GUI)
+cask "anythingllm"      # Local all-in-one AI app (chat with docs, agents)
 cask "google-gemini"    # Google Gemini desktop app
 brew "herdr"            # Agent multiplexer for the terminal
 tap "human37/open-wispr"
