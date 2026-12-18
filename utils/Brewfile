@@ -95,3 +95,4 @@ cask "keepingyouawake"
 cask "flux-app"
 cask "bitwarden"
 cask "yubico-authenticator"
+cask "tailscale-app"    # Mesh VPN (installer pkg needs sudo password)
